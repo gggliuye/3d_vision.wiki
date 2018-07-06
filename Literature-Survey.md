@@ -5,14 +5,18 @@ Loop-closure of ENSTA (http://cogrob.ensta-paristech.fr/loopclosure.html)
 SegMatch: Segment based loop-closure for 3D point clouds (https://arxiv.org/abs/1609.07720)
 
 # 3D segmentation
-### pixel level, with completion
+### pixel level, with completion, outdoor
 SEGCloud: Semantic Segmentation of 3D point clouds (https://arxiv.org/pdf/1711.09869.pdf) - 2018
+
 ### useful for single object
 PointNet: Deep Learning for Point Sets for 3D Classification and Segmentation (https://arxiv.org/pdf/1612.00593.pdf) - 2017
+
 ### large scene, indoor, SUNCG, with completion
 ScanComplete: Large-Scale Scene Completion and Semantic Segmentation for 3D Scans (https://arxiv.org/abs/1712.10215) - 2017
+
 ### voxel level, indoor, SUNCG, with completion, for single image
 SSCNET: Semantic Scene Completion from a Single Depth Image (http://sscnet.cs.princeton.edu/) - 2017
+
 ### bounding box level
 A Linear Approach to Matching Cuboids in RGBD Images - 2013
 
@@ -20,5 +24,8 @@ Holistic scene understanding for 3d object detection with rgbd cameras - 2013
 
 Deep sliding shapes for amodal 3d object detection in rgb-d images - 2016
 
-### superpoint graph (SPG)
+### superpoint graph (SPG), outdoor
 Large-scale Point Cloud Semantic Segmentation with Superpoint Graphs (https://arxiv.org/pdf/1711.09869.pdf) - 2018
+
+### feature based, outdoor, RF
+SEMANTIC 3D SCENE INTERPRETATION: A FRAMEWORK COMBINING OPTIMAL NEIGHBORHOOD SIZE SELECTION WITH RELEVANT FEATURES - 2014
