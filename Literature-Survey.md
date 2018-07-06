@@ -25,7 +25,7 @@ A Linear Approach to Matching Cuboids in RGBD Images - 2013
 Holistic scene understanding for 3d object detection with rgbd cameras - 2013
 
 Deep sliding shapes for amodal 3d object detection in rgb-d images - 2016
-
+(https://github.com/shurans/DeepSlidingShape)
 ### superpoint graph (SPG), outdoor
 Large-scale Point Cloud Semantic Segmentation with Superpoint Graphs (https://arxiv.org/pdf/1711.09869.pdf) - 2018
 
