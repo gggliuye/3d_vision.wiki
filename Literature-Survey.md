@@ -17,6 +17,8 @@ ScanComplete: Large-Scale Scene Completion and Semantic Segmentation for 3D Scan
 ### voxel level, indoor, SUNCG, with completion, for single image
 SSCNET: Semantic Scene Completion from a Single Depth Image (http://sscnet.cs.princeton.edu/) - 2017
 
+(https://github.com/shurans/sscnet)
+
 ### bounding box level
 A Linear Approach to Matching Cuboids in RGBD Images - 2013
 
