@@ -15,6 +15,7 @@ SegMatch: Segment based loop-closure for 3D point clouds (https://arxiv.org/abs/
 ### Conditional Euclidean Clustering
 sklearn (http://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering)
 AgglomerativeClustering (http://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html)
+K-mean
 
 
 # 3D segmentation
