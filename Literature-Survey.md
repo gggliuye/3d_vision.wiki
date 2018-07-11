@@ -17,6 +17,7 @@ sklearn (http://scikit-learn.org/stable/modules/clustering.html#hierarchical-clu
 AgglomerativeClustering (http://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html)
 K-mean
 
+[Some test](https://github.com/gggliuye/3d_segmentation/blob/master/sklearn_cluster.ipynb)
 
 # 3D segmentation
 ### pixel level, with completion, outdoor
