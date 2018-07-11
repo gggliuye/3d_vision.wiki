@@ -34,12 +34,13 @@ Large-scale Point Cloud Semantic Segmentation with Superpoint Graphs (https://ar
 ### feature based, outdoor, RF
 SEMANTIC 3D SCENE INTERPRETATION: A FRAMEWORK COMBINING OPTIMAL NEIGHBORHOOD SIZE SELECTION WITH RELEVANT FEATURES - 2014
 
-### Geometric Segmentation
-Region Growing Segmentation
+# Geometric Segmentation
+### Region Growing Segmentation
 (http://pointclouds.org/documentation/tutorials/region_growing_segmentation.php#region-growing-segmentation)
 
-Min Cut Segmentation
+### Min Cut Segmentation
 ( http://pointclouds.org/documentation/tutorials/min_cut_segmentation.php#min-cut-segmentation)
 ( http://gfx.cs.princeton.edu/pubs/Golovinskiy_2009_MBS/paper_small.pdf)
 
-Conditional Euclidean Clustering
+### Conditional Euclidean Clustering
+sklearn (http://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering)
