@@ -1,3 +1,10 @@
+# Data base of 2D
+
+NYU Depth V2 : RGB image, the raw depth image, and the class labels
+(https://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html)
+
+COCO : Common object in context
+(http://cocodataset.org/#home)
 
 # Data base of 3D
 
