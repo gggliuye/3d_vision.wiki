@@ -1,3 +1,5 @@
 Welcome to the 3d_segmentation wiki!
 
 [Literature Survey](https://github.com/gggliuye/3d_segmentation/wiki/Literature-Survey)
+
+[Data Base](https://github.com/gggliuye/3d_segmentation/wiki/Data-base)
