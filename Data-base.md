@@ -6,6 +6,9 @@ NYU Depth V2 : RGB image, the raw depth image, and the class labels
 COCO : Common object in context
 (http://cocodataset.org/#home)
 
+Pascal VOC Data : image classification, object detection, and segmentation
+(https://pjreddie.com/projects/pascal-voc-dataset-mirror/)
+
 # Data base of 3D
 
 Semantic 3d : semantic classification in 3D space outdoor
