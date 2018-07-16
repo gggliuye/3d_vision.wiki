@@ -3,6 +3,9 @@
 
 (https://click.intel.com/intelr-realsensetm-depth-camera-d435.html)
 
+### Intel® RealSense™ SDK 2016 R2 Documentation
+(https://software.intel.com/sites/landingpage/realsense/camera-sdk/v1.1/documentation/html/index.html?doc_devguide_introduction.html)
+
 ### full specification details of the D415 and D435 cameras 
 (https://www.mouser.com/pdfdocs/Intel_D400_Series_Datasheet.pdf)
 
