@@ -12,6 +12,7 @@ COCO : Common object in context
 
 Pascal VOC Data : image classification, object detection, and segmentation
 (https://pjreddie.com/projects/pascal-voc-dataset-mirror/)
+(http://host.robots.ox.ac.uk/pascal/VOC/voc2012/)
 
 # Data base of 3D
 
