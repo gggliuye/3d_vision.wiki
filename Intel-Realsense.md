@@ -2,5 +2,8 @@
 
 (https://click.intel.com/intelr-realsensetm-depth-camera-d435.html)
 
+### full specification details of the D415 and D435 cameras 
+(https://www.mouser.com/pdfdocs/Intel_D400_Series_Datasheet.pdf)
+
 ### the depth calculated by realsense camera
 (https://github.com/gggliuye/3d_segmentation/blob/master/realsense_depth.ipynb)
