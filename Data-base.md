@@ -19,6 +19,7 @@ image classification, object detection, and segmentation
 
 ### ADE20K
 (http://groups.csail.mit.edu/vision/datasets/ADE20K/)
+(http://sceneparsing.csail.mit.edu/)
 
 # Data base of 3D
 
