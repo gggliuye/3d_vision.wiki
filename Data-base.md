@@ -20,6 +20,7 @@ image classification, object detection, and segmentation
 ### ADE20K
 (http://groups.csail.mit.edu/vision/datasets/ADE20K/)
 (http://sceneparsing.csail.mit.edu/)
+-- demo in pytorch(https://github.com/CSAILVision/semantic-segmentation-pytorch)
 
 # Data base of 3D
 
