@@ -3,7 +3,8 @@
 Loop-closure of ENSTA (http://cogrob.ensta-paristech.fr/loopclosure.html)
 ### based on segmentation
 SegMatch: Segment based loop-closure for 3D point clouds (https://arxiv.org/abs/1609.07720)
-
+### RTAB-MAP method
+bags of words method, based on a memory management approch (https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/b/bc/TRO2013.pdf)
 # Geometric Segmentation
 ### Region Growing Segmentation
 (http://pointclouds.org/documentation/tutorials/region_growing_segmentation.php#region-growing-segmentation)
